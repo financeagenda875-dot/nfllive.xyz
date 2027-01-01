@@ -1,0 +1,21 @@
+# nfllive.xyz
+
+> nfllive.xyz is a light-mode live sports schedule and directory hub covering Soccer, NBA, NFL RedZone, CFB, NHL, MLB, MMA, and Boxing.
+
+## Primary Pages
+- [Home / Live Schedule](https://nfllive.xyz/): Real-time sports fixture schedule with local timezone conversion.
+- [About Us](https://nfllive.xyz/about-us.html): Editorial team and platform overview.
+- [DMCA Policy](https://nfllive.xyz/dmca.html): Copyright compliance and takedown process.
+- [Privacy Policy](https://nfllive.xyz/privacy-policy.html): Data handling and cookie policy.
+- [Terms and Conditions](https://nfllive.xyz/terms-and-conditions.html): Platform usage terms.
+- [Disclaimer](https://nfllive.xyz/disclaimer.html): Third-party embed and content disclaimer.
+- [Contact Us](https://nfllive.xyz/contact.html): Support and inquiries (dmca@nfllive.xyz).
+
+## Sports Covered
+- Global Soccer & English Premier League (EPL)
+- NFL & NFL RedZone
+- College Football (NCAAF / CFB)
+- NBA Basketball
+- NHL Hockey
+- MLB Baseball
+- UFC, MMA & Championship Boxing
